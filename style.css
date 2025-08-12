@@ -1,4 +1,4 @@
-/* Custom CSS for Portfolio Website */
+
 
 :root {
     --primary-color: #6c63ff;
@@ -56,7 +56,7 @@ h1, h2, h3, h4, h5, h6 {
     border-radius: 2px;
 }
 
-/* Navigation */
+
 .custom-navbar {
     background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(10px);
@@ -96,7 +96,7 @@ h1, h2, h3, h4, h5, h6 {
     width: 100%;
 }
 
-/* Hero Section */
+
 .hero-section {
     min-height: 100vh;
     background: var(--gradient-bg);
@@ -105,7 +105,7 @@ h1, h2, h3, h4, h5, h6 {
     overflow: hidden;
 }
 .highlight-name {
-    color: #00FFFF; /* Aqua Cyan for high contrast */
+    color: #00FFFF; 
   }
   
 
@@ -197,7 +197,7 @@ h1, h2, h3, h4, h5, h6 {
     color: white;
 }
 
-/* Hero Image */
+
 .hero-image {
     position: relative;
     height: 400px;
@@ -241,7 +241,7 @@ h1, h2, h3, h4, h5, h6 {
     50% { transform: translateY(-20px); }
 }
 
-/* About Section */
+
 .about-content {
     padding-right: 2rem;
 }
@@ -312,7 +312,7 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: var(--shadow-hover);
 }
 
-/* Skills Section */
+
 .skill-category {
     background: white;
     padding: 2rem;
@@ -359,7 +359,7 @@ h1, h2, h3, h4, h5, h6 {
     width: 20px;
 }
 
-/* Certifications */
+
 .certification-card {
     background: white;
     padding: 2.5rem;
@@ -411,7 +411,7 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: 500;
 }
 
-/* Projects */
+
 .project-card {
     background: white;
     padding: 2.5rem;
@@ -467,7 +467,7 @@ h1, h2, h3, h4, h5, h6 {
     font-weight: 500;
 }
 
-/* Interests */
+
 .interest-card {
     background: white;
     padding: 3rem 2rem;
@@ -501,7 +501,7 @@ h1, h2, h3, h4, h5, h6 {
     line-height: 1.5;
 }
 
-/* Contact Section */
+
 .bg-dark {
     background: var(--dark-color) !important;
 }
@@ -547,7 +547,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1.5rem;
 }
 
-/* Responsive Design */
+
 @media (max-width: 768px) {
     .section-padding {
         padding: 60px 0;
@@ -624,7 +624,7 @@ h1, h2, h3, h4, h5, h6 {
     }
 }
 
-/* Scroll animations */
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -640,7 +640,7 @@ h1, h2, h3, h4, h5, h6 {
     animation: fadeInUp 0.8s ease-out forwards;
 }
 
-/* Loading animation for skills */
+
 @keyframes skillLoad {
     0% { width: 0; }
     100% { width: 100%; }

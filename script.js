@@ -1,7 +1,7 @@
-// Portfolio Website JavaScript
+
 
 document.addEventListener('DOMContentLoaded', function() {
-    // Initialize all functionality
+    
     initializeNavigation();
     initializeScrollAnimations();
     initializeTypingEffect();
@@ -10,12 +10,12 @@ document.addEventListener('DOMContentLoaded', function() {
     initializeProjectCards();
 });
 
-// Navigation functionality
+
 function initializeNavigation() {
     const navbar = document.querySelector('.custom-navbar');
     const navLinks = document.querySelectorAll('.nav-link');
     
-    // Handle scroll effects on navbar
+   
     window.addEventListener('scroll', () => {
         if (window.scrollY > 100) {
             navbar.style.background = 'rgba(255, 255, 255, 0.98)';
@@ -26,7 +26,7 @@ function initializeNavigation() {
         }
     });
 
-    // Smooth scrolling for navigation links
+   
     navLinks.forEach(link => {
         link.addEventListener('click', (e) => {
             e.preventDefault();
@@ -41,7 +41,6 @@ function initializeNavigation() {
                 });
             }
             
-            // Close mobile menu if open
             const navbarCollapse = document.querySelector('.navbar-collapse');
             if (navbarCollapse.classList.contains('show')) {
                 bootstrap.Collapse.getInstance(navbarCollapse).hide();
@@ -49,7 +48,7 @@ function initializeNavigation() {
         });
     });
 
-    // Update active navigation link based on scroll position
+   
     window.addEventListener('scroll', updateActiveNavLink);
 }
 
@@ -75,7 +74,6 @@ function updateActiveNavLink() {
     });
 }
 
-// Scroll animations
 function initializeScrollAnimations() {
     const observerOptions = {
         threshold: 0.1,
@@ -92,7 +90,6 @@ function initializeScrollAnimations() {
         });
     }, observerOptions);
 
-    // Observe all animated elements
     const animatedElements = document.querySelectorAll('.skill-category, .project-card, .certification-card, .interest-card');
     animatedElements.forEach(el => {
         el.style.opacity = '0';
@@ -102,7 +99,7 @@ function initializeScrollAnimations() {
     });
 }
 
-// Typing effect for hero section
+
 function initializeTypingEffect() {
     const heroSubtitle = document.querySelector('.hero-subtitle');
     const originalText = heroSubtitle.textContent;
@@ -119,15 +116,15 @@ function initializeTypingEffect() {
         }
     }
     
-    // Start typing effect after a short delay
+   
     setTimeout(typeNextCharacter, 1000);
 }
 
-// Particle effect for hero section
+
 function initializeParticles() {
     const heroSection = document.querySelector('.hero-section');
     
-    // Create floating particles
+    
     for (let i = 0; i < 20; i++) {
         createParticle(heroSection);
     }
@@ -145,13 +142,13 @@ function createParticle(container) {
         z-index: 1;
     `;
     
-    // Random position
+    
     particle.style.left = Math.random() * 100 + '%';
     particle.style.top = Math.random() * 100 + '%';
     
     container.appendChild(particle);
     
-    // Animate particle
+    
     animateParticle(particle);
 }
 
@@ -172,7 +169,7 @@ function animateParticle(particle) {
     });
 }
 
-// Skill animations
+
 function initializeSkillAnimations() {
     const skillItems = document.querySelectorAll('.skill-item');
     
@@ -195,7 +192,6 @@ function initializeSkillAnimations() {
     });
 }
 
-// Project cards interactions
 function initializeProjectCards() {
     const projectCards = document.querySelectorAll('.project-card');
     
@@ -210,30 +206,29 @@ function initializeProjectCards() {
             icon.style.transform = 'scale(1) rotate(0deg)';
         });
         
-        // Add click interaction
         card.addEventListener('click', () => {
             const title = card.querySelector('h4').textContent;
             const description = card.querySelector('p').textContent;
             
-            // You can expand this to show a modal or navigate to project details
+            
             console.log(`Project clicked: ${title}`);
         });
     });
 }
 
-// Contact form handling (if added in future)
+
 function initializeContactForm() {
     const contactLinks = document.querySelectorAll('.contact-link');
     
     contactLinks.forEach(link => {
         link.addEventListener('click', (e) => {
-            // Add analytics tracking here if needed
+            
             console.log(`Contact method clicked: ${link.href}`);
         });
     });
 }
 
-// Utility functions
+
 function debounce(func, wait) {
     let timeout;
     return function executedFunction(...args) {
@@ -246,7 +241,7 @@ function debounce(func, wait) {
     };
 }
 
-// Theme toggle (for future enhancement)
+
 function initializeThemeToggle() {
     const themeToggle = document.getElementById('theme-toggle');
     if (themeToggle) {
@@ -257,7 +252,7 @@ function initializeThemeToggle() {
             );
         });
         
-        // Load saved theme
+        
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme === 'dark') {
             document.body.classList.add('dark-theme');
@@ -265,7 +260,7 @@ function initializeThemeToggle() {
     }
 }
 
-// Performance optimization
+
 function optimizeImages() {
     const images = document.querySelectorAll('img');
     
@@ -289,25 +284,24 @@ function optimizeImages() {
     });
 }
 
-// Initialize everything when DOM is ready
+
 document.addEventListener('DOMContentLoaded', () => {
-    // Add loading animation
+   
     document.body.style.opacity = '0';
     window.addEventListener('load', () => {
         document.body.style.transition = 'opacity 0.5s ease-in';
         document.body.style.opacity = '1';
     });
     
-    // Initialize contact form if present
+   
     initializeContactForm();
-    
-    // Initialize theme toggle if present
+   
     initializeThemeToggle();
     
-    // Optimize images
+   
     optimizeImages();
     
-    // Add smooth hover effects to all buttons
+    
     const buttons = document.querySelectorAll('.btn');
     buttons.forEach(btn => {
         btn.addEventListener('mouseenter', () => {
@@ -320,18 +314,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-// Error handling
+
 window.addEventListener('error', (e) => {
     console.error('Portfolio website error:', e.error);
 });
 
-// Analytics (placeholder for future implementation)
+
 function trackEvent(eventName, eventData) {
-    // Google Analytics or other tracking service
+    
     console.log('Event tracked:', eventName, eventData);
 }
 
-// Export functions for potential module use
+
 window.PortfolioWebsite = {
     initializeNavigation,
     initializeScrollAnimations,
